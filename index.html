@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Virtual Team Design</title>
+  <meta name="description" content="Virtual Team Design. Appointments by referral only." />
+
+  <style>
+    :root {
+      --background: #050505;
+      --gold-light: #f0d48b;
+      --gold-mid: #c89f45;
+      --gold-dark: #8f6d28;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      min-height: 100%;
+      margin: 0;
+    }
+
+    body {
+      display: grid;
+      place-items: center;
+      min-height: 100svh;
+      padding: 2rem;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at center, rgba(255, 255, 255, 0.018), transparent 42%),
+        var(--background);
+      color: var(--gold-mid);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    main {
+      width: min(92vw, 1100px);
+      text-align: center;
+      transform: translateY(-2vh);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(3rem, 7.5vw, 7.5rem);
+      font-weight: 400;
+      line-height: 1.05;
+      letter-spacing: -0.025em;
+      background: linear-gradient(
+        180deg,
+        var(--gold-light) 0%,
+        var(--gold-mid) 50%,
+        var(--gold-dark) 100%
+      );
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-shadow: 0 0 24px rgba(200, 159, 69, 0.08);
+    }
+
+    p {
+      margin: clamp(1.6rem, 3vw, 2.4rem) 0 0;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: clamp(0.72rem, 1.25vw, 1rem);
+      font-weight: 500;
+      letter-spacing: clamp(0.18em, 0.5vw, 0.42em);
+      line-height: 1.7;
+      text-transform: uppercase;
+      color: #d8b96c;
+    }
+
+    @media (max-width: 520px) {
+      body {
+        padding: 1.25rem;
+      }
+
+      h1 {
+        max-width: 9ch;
+        margin-inline: auto;
+      }
+
+      p {
+        max-width: 24rem;
+        margin-inline: auto;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <h1>Virtual Team Design</h1>
+    <p>Appointments by referral only.</p>
+  </main>
+</body>
+</html>
